@@ -1,7 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/DHBern/danina-data/refs/heads/main/custom/danina.css"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/DHBern/danina-data/refs/heads/main/custom/danina.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -3121,7 +3118,7 @@
                <milestone unit="line" facs="#facs_139_l_13" n="N003"/>
             <emph rend="underlined">одна</emph> во всем свете и никто-никто не может мне помочь, кроме меня
                <milestone unit="line" facs="#facs_139_l_14" n="N004"/>самой, и это было не тяжело, а как то сладостно приятно. Одна, и не нужно
-               <milestone unit="line" facs="#facs_139_l_15" n="N005"/>мне никого, и его тоже не нужно. Я, наконец, достигла того, <del rend="strikethrough">чег</del> к чему стре<milestone unit="line" facs="#facs_139_l_17" n="N006"/>милась: я счастлива и без него. Лишь бы только он жил.
+               <milestone unit="line" facs="#facs_139_l_15" n="N005"/>мне никого, и его тоже не нужно. Я, наконец, достигла того, <del rend="strikethrough">чег</del> к чему <damage type="punchhole">стре<milestone unit="line" facs="#facs_139_l_17" n="N006"/>милась</damage>: я счастлива и без него. Лишь бы только он жил.
             </p>
          <p facs="#facs_139_r_1" xml:lang="de" corresp="#p0439-ru">{TRANSLATION GOES HERE}
                <milestone unit="line" facs="#facs_139_l_11" n="N001"/>Сегодня ночью я проснулась от страшного сердцебиения: я <emph rend="underlined">почувствовала</emph>
