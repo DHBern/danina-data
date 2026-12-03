@@ -1,7 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/DHBern/danina-data/refs/heads/main/custom/danina.css"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/DHBern/danina-data/refs/heads/main/custom/danina.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -2258,10 +2255,9 @@
 		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
 		"org": "http://www.w3.org/ns/org#"
 	},
-	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?person_annotation_20261103180748670",
+	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?person_annotation_20261103181544661",
 	"type": "oa:Annotation",
-	"dcterms:created": "2026-11-03T17:07:48.670Z",
-	"dcterms:modified": "2026-11-03T17:15:44.661Z",
+	"dcterms:created": "2026-11-03T17:15:44.661Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/rtwlk",
 		"@type": [
@@ -2272,7 +2268,7 @@
 	},
 	"oa:motivatedBy": "oa:identifying",
 	"oa:hasTarget": {
-		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?person_annotation_20261103180748670#Target",
+		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?person_annotation_20261103181544661#Target",
 		"@type": "oa:SpecificResource",
 		"oa:hasSource": {
 			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml",
@@ -2286,7 +2282,7 @@
 			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
-			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?person_annotation_20261103180748670#Selector",
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?person_annotation_20261103181544661#Selector",
 			"@type": "oa:XPathSelector",
 			"rdf:value": "TEI/text/body/p[47]/persName"
 		}
@@ -2495,10 +2491,9 @@
 		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
 		"org": "http://www.w3.org/ns/org#"
 	},
-	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?date_annotation_20261103181002874",
+	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?date_annotation_20261103181027582",
 	"type": "oa:Annotation",
-	"dcterms:created": "2026-11-03T17:10:02.874Z",
-	"dcterms:modified": "2026-11-03T17:10:27.582Z",
+	"dcterms:created": "2026-11-03T17:10:27.582Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/rtwlk",
 		"@type": [
@@ -2509,7 +2504,7 @@
 	},
 	"oa:motivatedBy": "oa:identifying",
 	"oa:hasTarget": {
-		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?date_annotation_20261103181002874#Target",
+		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?date_annotation_20261103181027582#Target",
 		"@type": "oa:SpecificResource",
 		"oa:hasSource": {
 			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml",
@@ -2523,7 +2518,7 @@
 			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
-			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?date_annotation_20261103181002874#Selector",
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group3/div-13_009.xml?date_annotation_20261103181027582#Selector",
 			"@type": "oa:XPathSelector",
 			"rdf:value": "TEI/text/body/p[53]/date"
 		}
@@ -2874,8 +2869,7 @@
                <milestone unit="line" facs="#facs_154_l_27" n="N001"/>Я сказала, что тоже собираюсь поехать в горы к Киндману. Это, быть
                <milestone unit="line" facs="#facs_154_l_29" n="N002"/>может, не надо было говорить, но я хотела подчеркнуть мою к нему бли<milestone unit="line" facs="#facs_154_l_30" n="N003"/>зость. Ей это было, кажется, неприятно.
             </p>
-         <p facs="#facs_154_r_4" xml:lang="ru" xml:id="p0501-ru">
-            <milestone unit="line" facs="#facs_154_l_7" n="N001"/>&amp;lt;о&amp;gt;Вчера&amp;lt;о&amp;gt; я получила открытку от <persName key="Бориса" ref="https://danina.digitaleditions.ch/id/danina_p013">Бориса</persName>. (До этого он прислал мне три длин<milestone unit="line" facs="#facs_154_l_8" n="N002"/>ных письма.) Пишет, что решил остаться там, не смотря на слабую деятель<milestone unit="line" facs="#facs_154_l_9" n="N003"/>ность сердца (он уже собирался возвращаться); лежит целыми днями и читает
+         <p facs="#facs_154_r_4" xml:lang="ru" xml:id="p0501-ru">Вчера я получила открытку от <persName key="Бориса" ref="https://danina.digitaleditions.ch/id/danina_p013">Бориса</persName>. (До этого он прислал мне три длин<milestone unit="line" facs="#facs_154_l_8" n="N002"/>ных письма.) Пишет, что решил остаться там, не смотря на слабую деятель<milestone unit="line" facs="#facs_154_l_9" n="N003"/>ность сердца (он уже собирался возвращаться); лежит целыми днями и читает
                <milestone unit="line" facs="#facs_154_l_10" n="N004"/>Шекспира. „И нахожу, что я был осел, давно не занявшись основательным изу<milestone unit="line" facs="#facs_154_l_11" n="N005"/>чением этого гениальнейшего из людей. Я преклонаюсь перед ним, изумляюсь
                <milestone unit="line" facs="#facs_154_l_12" n="N006"/>ему, горжусь им за человека“.
             </p>
