@@ -2527,7 +2527,7 @@
             <milestone unit="line" facs="#facs_158_l_11" n="N001"/>Проснувшись среди ночи, я не была в состоянии поймать еще одно чудное,
                <milestone unit="line" facs="#facs_158_l_12" n="N002"/>полное счастья воспоминание. Мне было очень-очень хорошо, я была счастлива,
                <milestone unit="line" facs="#facs_158_l_13" n="N003"/>он любил меня, как свое маленькое дитя, он пел мне песни и баюкал меня.
-               <milestone unit="line" facs="#facs_158_l_14" n="N004"/>И <damage type="punchhole">мне </damage>было так хорошо и так легко дышать. Я чувствовала себя как
+               <milestone unit="line" facs="#facs_158_l_14" n="N004"/>И <damage type="punchhole"><damage type="punchhole">мне </damage></damage>было так хорошо и так легко дышать. Я чувствовала себя как
                <milestone unit="line" facs="#facs_158_l_15" n="N005"/>маленькая птичка под крылышком.
             </p>
          <p facs="#facs_158_r_6" xml:lang="de" corresp="#p0517-ru">{TRANSLATION GOES HERE}
