@@ -1,7 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/DHBern/danina-data/refs/heads/main/custom/danina.css"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/DHBern/danina-data/refs/heads/main/custom/danina.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -2304,7 +2301,7 @@
                <milestone unit="line" facs="#facs_156_l" n="N001"/>154</fw>
          </p>
          <p facs="#facs_156_r_2" xml:lang="ru" xml:id="p0507-ru">
-            <milestone unit="line" facs="#facs_156_l_28" n="N001"/>для разговоров... о <persName key="нем" ref="https://danina.digitaleditions.ch/id/danina_p013">нем</persName>. Мы много смѣялись над этим: как это было наивно!
+            <milestone unit="line" facs="#facs_156_l_28" n="N001"/>для разговоров... о <persName key="нем" ref="https://danina.digitaleditions.ch/id/danina_p013">нем</persName>. Мы много смялись над этим: как это было наивно!
                <milestone unit="line" facs="#facs_156_l_29" n="N002"/>- „Он - большое дитя“, сказала <persName key="она" ref="https://danina.digitaleditions.ch/id/danina_p012">она</persName>, „я к нему и отношусь, как к ребенку, но
                <milestone unit="line" facs="#facs_156_l_30" n="N003"/>он понимает это иначе.“
                <milestone unit="line" facs="#facs_156_l_31" n="N004"/>- „Это и со мной повторяется также точно.“
