@@ -605,7 +605,6 @@
 	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-12_003.xml?work_annotation_20261118214118596",
 	"type": "oa:Annotation",
 	"dcterms:created": "2026-11-18T20:41:18.596Z",
-	"dcterms:modified": "2026-11-18T20:41:18.596Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/rtwlk",
 		"@type": [
@@ -631,25 +630,93 @@
 		},
 		"oa:hasSelector": {
 			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-12_003.xml?work_annotation_20261118214118596#Selector",
-			"@type": "oa:RangeSelector",
-			"oa:hasStartSelector": {
-				"@type": "oa:XPathSelector",
-				"rdf:value": "TEI/text/body/p[5]/title"
-			},
-			"oa:hasEndSelector": {
-				"@type": "oa:XPathSelector",
-				"rdf:value": "TEI/text/body/p[5]"
-			},
-			"oa:refinedBy": {
-				"@type": "oa:TextPositionSelector",
-				"oa:start": 0,
-				"oa:end": 437
-			}
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/p[5]/title/title"
 		}
 	},
 	"oa:hasBody": {
 		"@type": "bf:Title",
 		"@id": "https://danina.digitaleditions.ch/id/danina_w029",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	},
+	"cwrc:hasCertainty": "cwrc:high"
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-12_003.xml?person_annotation_20261208172640188",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-08T16:26:40.188Z",
+	"dcterms:modified": "2026-12-08T16:26:40.188Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/rtwlk",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "rtwlk"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-12_003.xml?person_annotation_20261208172640188#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-12_003.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-12_003.xml?person_annotation_20261208172640188#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/p[7]/persName[3]"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "https://danina.digitaleditions.ch/id/danina_p013",
 		"dc:format": "text/plain"
 	},
 	"as:generator": {
@@ -722,7 +789,7 @@
             <milestone unit="line" facs="#facs_93_l_30" n="N001"/>Я хотела бы умерeть не здесь, вдали от родины, в постели, а там у
                <milestone unit="line" facs="#facs_93_l_31" n="N002"/>нас на горе, около кладбища, под большим дубом, где в тихие часы за<milestone unit="line" facs="#facs_93_l_35" n="N003"/><damage type="punchhole">ката</damage> солнца я слушала когда то стрекотание кузнечиков и вдыхала
                <milestone unit="line" facs="#facs_93_l_37" n="N004"/>&amp;lt;запах&amp;gt; степной травы. Воздух был там так чист, а вид так мил моей душе,
-               <milestone unit="line" facs="#facs_93_l_38" n="N005"/>что там я спокойно заснула бы навсегда. Но боюсь, как бы не приш<milestone unit="line" facs="#facs_93_l_39" n="N006"/>лось мне сказать в смертный час словами <title key="Мцыри" ref="https://danina.digitaleditions.ch/id/danina_w029" cert="high">Мцыри</title> Лермонтова<note type="researchNote">[TODO]: Worte zu Michail Lermontovs «Мцыри»/«Mcyri»?</note>:
+               <milestone unit="line" facs="#facs_93_l_38" n="N005"/>что там я спокойно заснула бы навсегда. Но боюсь, как бы не приш<milestone unit="line" facs="#facs_93_l_39" n="N006"/>лось мне сказать в смертный час словами <title key="Мцыри" ref="https://danina.digitaleditions.ch/id/danina_w029" cert="high"><title>Мцыри</title></title> Лермонтова<note type="researchNote">[TODO]: Worte zu Michail Lermontovs «Мцыри»/«Mcyri»?</note>:
             <quote>
                <milestone unit="line" facs="#facs_93_l_6" n="N001"/>«Меня печалит лишь одно:
                <milestone unit="line" facs="#facs_93_l_7" n="N002"/>«Мой труп холодный и немой
@@ -763,7 +830,7 @@
                   <milestone unit="line" facs="#facs_94_l_24" n="N001"/>[<del rend="strikethrough">24</del>]
             </del>
             </fw>
-            <milestone unit="line" facs="#facs_94_l_29" n="N001"/>высказать ему все то, что лежит у меня на душе. Иногда мне так хо<milestone unit="line" facs="#facs_94_l_30" n="N002"/>телось бы сказать ему, что я его люблю. Но я не могу решиться на это.
+            <milestone unit="line" facs="#facs_94_l_29" n="N001"/>высказать <persName key="ему" ref="https://danina.digitaleditions.ch/id/danina_p013" cert="high">ему</persName> все то, что лежит у меня на душе. Иногда мне так хо<milestone unit="line" facs="#facs_94_l_30" n="N002"/>телось бы сказать ему, что я его люблю. Но я не могу решиться на это.
                <milestone unit="line" facs="#facs_94_l_31" n="N003"/>Мне хочется так же показать ему некоторые отрывки этих дневников,
                <milestone unit="line" facs="#facs_94_l_32" n="N004"/>но едва ли я смогу сделать это.
             
