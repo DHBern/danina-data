@@ -1,4 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/DHBern/danina-data/refs/heads/main/custom/danina.css"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="https://raw.githubusercontent.com/DHBern/danina-data/refs/heads/main/custom/danina.css"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -203,7 +206,7 @@
 	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml?person_annotation_20261118231556221",
 	"type": "oa:Annotation",
 	"dcterms:created": "2026-11-18T22:15:56.221Z",
-	"dcterms:modified": "2026-11-18T22:15:56.221Z",
+	"dcterms:modified": "2026-12-09T13:38:35.003Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/rtwlk",
 		"@type": [
@@ -245,7 +248,7 @@
 		"schema:url": "https://leaf-writer.lincsproject.ca/",
 		"schema:softwareVersion": "4.3.2"
 	},
-	"cwrc:hasCertainty": "cwrc:high"
+	"cwrc:hasCertainty": "cwrc:medium"
 }]]>
         </rdf:Description>
       
@@ -1441,6 +1444,246 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml?person_annotation_20261209144932827",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-09T13:49:32.827Z",
+	"dcterms:modified": "2026-12-09T13:49:32.827Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/rtwlk",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "rtwlk"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml?person_annotation_20261209144932827#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml?person_annotation_20261209144932827#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/p[31]/persName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "https://danina.digitaleditions.ch/id/danina_p122",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	},
+	"cwrc:hasCertainty": "cwrc:high"
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml?person_annotation_20261209145101571",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-09T13:51:01.571Z",
+	"dcterms:modified": "2026-12-09T13:51:01.571Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/rtwlk",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "rtwlk"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml?person_annotation_20261209145101571#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml?person_annotation_20261209145101571#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/p[49]/persName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "https://danina.digitaleditions.ch/id/danina_p112",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	},
+	"cwrc:hasCertainty": "cwrc:high"
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml?work_annotation_20261209145147120",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-09T13:51:47.120Z",
+	"dcterms:modified": "2026-12-09T13:51:47.120Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/rtwlk",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "rtwlk"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml?work_annotation_20261209145147120#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_005.xml?work_annotation_20261209145147120#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/p[49]/title"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "bf:Title",
+		"@id": "https://danina.digitaleditions.ch/id/danina_w030",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	},
+	"cwrc:hasCertainty": "cwrc:high"
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData></teiHeader>
    <text>
       <body>
@@ -1469,7 +1712,7 @@
                <milestone unit="line" facs="#facs_124_l_35" n="N005"/>было бы быть для всех, но так это в действительности лишь для тех счастлив<milestone unit="line" facs="#facs_124_l_36" n="N006"/>
             <milestone unit="line" facs="#facs_124_l_37" n="N007"/>цев, которые любят друг друга, &amp;lt;любят впервые&amp;gt;, по настоящему,  те, сначала душу, а вместе с ней, но
                <milestone unit="line" facs="#facs_124_l_38" n="N008"/>уже много спустя и тело. Но для тех, кто привык отдавать или брать
-               <milestone unit="line" facs="#facs_124_l_39" n="N009"/>тело без души (<persName key="он" ref="https://danina.digitaleditions.ch/id/danina_p013" cert="high">он</persName> сказал о себе: «мальчишка я был очень распущенный») все это
+               <milestone unit="line" facs="#facs_124_l_39" n="N009"/>тело без души (<persName key="он" ref="https://danina.digitaleditions.ch/id/danina_p013" cert="medium">он</persName> сказал о себе: «мальчишка я был очень распущенный») все это
                <milestone unit="line" facs="#facs_124_l_40" n="N010"/>должно быть <emph rend="underlined">навеки</emph> испорчено, осквернено и разбито. И это ужасно. Неужели
                <milestone unit="line" facs="#facs_124_l_41" n="N011"/>никогда не будет возможно иначе воспитывать детей, которых теперь так <damage type="punchhole">ка<milestone unit="line" facs="#facs_124_l_42" n="N012"/>лечит</damage>?
             </p>
@@ -1661,7 +1904,7 @@
          <p facs="#facs_126_r_5" xml:lang="ru" xml:id="p0392-ru">
             <milestone unit="line" facs="#facs_126_l_28" n="N001"/>"Сознание выполненной задачи может уничтожить страх смерти, и
                <milestone unit="line" facs="#facs_126_l_29" n="N002"/>
-            <del rend="strikethrough">честно</del> пройденный путь жизни даст покойный конец. И от человека остануть<milestone unit="line" facs="#facs_126_l_34" n="N003"/>ся только одни дела его!" Так писал Горький<note type="researchNote">[TODO]: Wird hier wirklich Maxim Gorki zitiert?</note>.
+            <del rend="strikethrough">честно</del> пройденный путь жизни даст покойный конец. И от человека остануть<milestone unit="line" facs="#facs_126_l_34" n="N003"/>ся только одни дела его!" Так писал <persName key="Горький" ref="https://danina.digitaleditions.ch/id/danina_p122" cert="high">Горький</persName><note type="researchNote">[TODO]: Wird hier wirklich Maxim Gorki zitiert?</note>.
             </p>
          <p facs="#facs_126_r_5" xml:lang="de" corresp="#p0392-ru">{TRANSLATION GOES HERE}
                <milestone unit="line" facs="#facs_126_l_28" n="N001"/>"Сознание выполненной задачи может уничтожить страх смерти, и
@@ -1780,7 +2023,7 @@
             </p>
          <p facs="#facs_127_r_7" xml:lang="ru" xml:id="p0401-ru">
             <milestone unit="line" facs="#facs_127_l_24" n="N001"/>Тем скорее, мне кажется, чем больше русских способны будут найти у
-               <milestone unit="line" facs="#facs_127_l_25" n="N002"/>себя в душе то, что там запрятано слишком глубоко. То, что нашел, нако<milestone unit="line" facs="#facs_127_l_30" n="N003"/>нец студент <del rend="strikethrough">&amp;lt;???&amp;gt;</del> из рассказа Андреева "Иностранец". Он мечтал навсегда уехать
+               <milestone unit="line" facs="#facs_127_l_25" n="N002"/>себя в душе то, что там запрятано слишком глубоко. То, что нашел, нако<milestone unit="line" facs="#facs_127_l_30" n="N003"/>нец студент <del rend="strikethrough">&amp;lt;???&amp;gt;</del> из рассказа <persName key="Андреева" ref="https://danina.digitaleditions.ch/id/danina_p112" cert="high">Андреева</persName> "<title key="Иностранец" ref="https://danina.digitaleditions.ch/id/danina_w030" cert="high">Иностранец</title>". Он мечтал навсегда уехать
                <milestone unit="line" facs="#facs_127_l_36" n="N004"/>заграницу – жить и учиться там. Он не любил всей неустроенной, хаотичес<milestone unit="line" facs="#facs_127_l_37" n="N005"/>кой и бессмысленной жизни своей родины, не любил улиц, по которым ходил
             <pb corresp="#facs_128" n="128" xml:id="img_0128" ana="126r" facs="https://www.e-manuscripta.ch/i3f/v30/4597869/full/max/0/default.jpg"/>
             <fw facs="#facs_128_r_3" type="page-number" place="top">
