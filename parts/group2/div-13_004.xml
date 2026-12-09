@@ -1792,86 +1792,6 @@
 		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
 		"org": "http://www.w3.org/ns/org#"
 	},
-	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml?person_annotation_20261209132149965",
-	"type": "oa:Annotation",
-	"dcterms:created": "2026-12-09T12:21:49.965Z",
-	"dcterms:modified": "2026-12-09T12:21:49.965Z",
-	"dcterms:creator": {
-		"@id": "https://github.com/rtwlk",
-		"@type": [
-			"cwrc:NaturalPerson",
-			"schema:Person"
-		],
-		"cwrc:hasName": "rtwlk"
-	},
-	"oa:motivatedBy": "oa:identifying",
-	"oa:hasTarget": {
-		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml?person_annotation_20261209132149965#Target",
-		"@type": "oa:SpecificResource",
-		"oa:hasSource": {
-			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml",
-			"@type": "dctypes:Text",
-			"dc:format": "text/xml"
-		},
-		"oa:renderedVia": {
-			"@id": "https://leaf-writer.leaf-vre.org",
-			"@type": "as:Application",
-			"rdfs:label": "LEAF-Writer",
-			"schema:softwareVersion": "4.3.2"
-		},
-		"oa:hasSelector": {
-			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml?person_annotation_20261209132149965#Selector",
-			"@type": "oa:XPathSelector",
-			"rdf:value": "TEI/text/body/p[3]/persName"
-		}
-	},
-	"oa:hasBody": {
-		"@type": "cwrc:NaturalPerson",
-		"@id": "https://danina.digitaleditions.ch/id/danina_p005",
-		"dc:format": "text/plain"
-	},
-	"as:generator": {
-		"@id": "https://leaf-writer.leaf-vre.org",
-		"@type": "as:Application",
-		"rdfs:label": "LEAF-Writer",
-		"schema:url": "https://leaf-writer.lincsproject.ca/",
-		"schema:softwareVersion": "4.3.2"
-	},
-	"cwrc:hasCertainty": "cwrc:high"
-}]]>
-        </rdf:Description>
-      
-        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
-          <![CDATA[{
-	"@context": {
-		"dcterms:created": {
-			"@type": "xsd:dateTime",
-			"@id": "dcterms:created"
-		},
-		"dcterms:issued": {
-			"@type": "xsd:dateTime",
-			"@id": "dcterms:issued"
-		},
-		"oa:motivatedBy": {
-			"@type": "oa:Motivation"
-		},
-		"@language": "en",
-		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
-		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
-		"as": "http://www.w3.org/ns/activitystreams#",
-		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
-		"dc": "http://purl.org/dc/elements/1.1/",
-		"dcterms": "http://purl.org/dc/terms/",
-		"foaf": "http://xmlns.com/foaf/0.1/",
-		"geo": "http://www.geonames.org/ontology#",
-		"oa": "http://www.w3.org/ns/oa#",
-		"schema": "http://schema.org/",
-		"xsd": "http://www.w3.org/2001/XMLSchema#",
-		"fabio": "https://purl.org/spar/fabio#",
-		"bf": "http://www.openlinksw.com/schemas/bif#",
-		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
-		"org": "http://www.w3.org/ns/org#"
-	},
 	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml?person_annotation_20261209132328192",
 	"type": "oa:Annotation",
 	"dcterms:created": "2026-12-09T12:23:28.192Z",
@@ -2332,7 +2252,7 @@
                <milestone unit="line" facs="#facs_117_l_22" n="N001"/>Истинная любовь лучезарна.
             </p>
          <p facs="#facs_117_r_4" xml:lang="ru" xml:id="p0355-ru">
-            <milestone unit="line" facs="#facs_117_l_6" n="N001"/>Я почти задыхалась, когда знала, что увижу <persName key="его" ref="https://danina.digitaleditions.ch/id/danina_p005" cert="high">его</persName>, но, как только видела,
+            <milestone unit="line" facs="#facs_117_l_6" n="N001"/>Я почти задыхалась, когда знала, что увижу его, но, как только видела,
                <milestone unit="line" facs="#facs_117_l_7" n="N002"/>чувствовала себя совершенно спокойной и как будто была где то высоко, на вы<milestone unit="line" facs="#facs_117_l_8" n="N003" break="no"/>сокой- высокой горе. Перед уроком меня часто мучило сознание, что я ничего не
                <milestone unit="line" facs="#facs_117_l_9" n="N004"/>знаю, но когда он спрашивал меня, я вдруг начинала все понимать, и знала,
                <milestone unit="line" facs="#facs_117_l_10" n="N005"/>и вспоминала то, чего при других обстоятельствах ни за что не смогла бы вспом<milestone unit="line" facs="#facs_117_l_11" n="N006" break="no"/>нить или объяснить.
