@@ -2160,6 +2160,165 @@
 	"cwrc:hasCertainty": "cwrc:high"
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml?person_annotation_20261209135932112",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-09T12:59:32.112Z",
+	"dcterms:modified": "2026-12-09T12:59:32.112Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/rtwlk",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "rtwlk"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml?person_annotation_20261209135932112#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml?person_annotation_20261209135932112#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/p[11]/persName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "https://danina.digitaleditions.ch/id/danina_o003",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	},
+	"cwrc:hasCertainty": "cwrc:high"
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml?note_annotation_20261209140236232",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-09T13:02:36.232Z",
+	"dcterms:modified": "2026-12-09T13:02:36.232Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/rtwlk",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "rtwlk"
+	},
+	"oa:motivatedBy": "oa:describing",
+	"oa:hasTarget": {
+		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml?note_annotation_20261209140236232#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml",
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_004.xml?note_annotation_20261209140236232#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/p[13]/note"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NoteInternal",
+		"dc:format": "text/plain",
+		"rdf:value": "[TODO]: Ist Olja ein weiterer Kosename für Boris Ferdmann?"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData></teiHeader>
    <text>
       <body>
@@ -2232,7 +2391,7 @@
             <milestone unit="line" facs="#facs_118_l_25" n="N001"/>Может быть, это неприлично девушке писать такие вещи? - Что мне до этого!
                <milestone unit="line" facs="#facs_118_l_26" n="N002"/>Когда я ехала заграницу, у меня в подсознании шевелилось: там я встречу того,
                <milestone unit="line" facs="#facs_118_l_27" n="N003"/>кто будет меня любить. При виде одного молодого человека в <placeName key="Ментоне" ref="https://danina.digitaleditions.ch/id/danina_o003" cert="high">Ментоне</placeName> я подумала:
-               <milestone unit="line" facs="#facs_118_l_28" n="N004"/>"Может быть, это он". Но это был не он. Когда приехал Борис, и я услышала его го<milestone unit="line" facs="#facs_118_l_33" n="N005"/>лос, я опять подумала: «Это он». И это был он. Правда, он меня не любит. Но я люб<milestone unit="line" facs="#facs_118_l_34" n="N006"/>лю его. Да и что значит "не любит" в моем положении? Он поступает, как если
+               <milestone unit="line" facs="#facs_118_l_28" n="N004"/>"Может быть, это он". Но это был не он. Когда приехал <persName key="Борис" ref="https://danina.digitaleditions.ch/id/danina_o003" cert="high">Борис</persName>, и я услышала его го<milestone unit="line" facs="#facs_118_l_33" n="N005"/>лос, я опять подумала: «Это он». И это был он. Правда, он меня не любит. Но я люб<milestone unit="line" facs="#facs_118_l_34" n="N006"/>лю его. Да и что значит "не любит" в моем положении? Он поступает, как если
                <milestone unit="line" facs="#facs_118_l_35" n="N007"/>бы он любил меня. Он любит меня не как женщину, а как человека, однако мне
                <milestone unit="line" facs="#facs_118_l_36" n="N008"/>кажется, что и не только как человека, но и как <emph rend="underlined">женщину- сестру</emph>. Верный
                <milestone unit="line" facs="#facs_118_l_37" n="N009"/>признак любви, которая может длиться, если мужчине кажется сначала,
@@ -2249,7 +2408,7 @@
                <milestone unit="line" facs="#facs_118_l_38" n="N010"/>что он любит женщину, как сестру.
             </p>
          <p facs="#facs_118_r_4" xml:lang="ru" xml:id="p0360-ru">
-            <milestone unit="line" facs="#facs_118_l_4" n="N001"/>Один мой знакомый говорил мне: «Я очень люблю Олю, это правда, но как сест<milestone unit="line" facs="#facs_118_l_5" n="N002" break="no"/>ру и мне даже дико и нелепо подумать, что эта Оля, маленькая Оля, могла
+            <milestone unit="line" facs="#facs_118_l_4" n="N001"/>Один мой знакомый говорил мне: «Я очень люблю Олю<note type="researchNote">[TODO]: Ist Olja ein weiterer Kosename für Boris Ferdmann?</note>, это правда, но как сест<milestone unit="line" facs="#facs_118_l_5" n="N002" break="no"/>ру и мне даже дико и нелепо подумать, что эта Оля, маленькая Оля, могла
                <milestone unit="line" facs="#facs_118_l_6" n="N003"/>бы быть моей женой". Но маленькая Оля любила его долго и упорно, и он же<milestone unit="line" facs="#facs_118_l_7" n="N004"/>нился на ней. И вот, что он сказал ей через год: "Если мы проживем вместе еще
                <milestone unit="line" facs="#facs_118_l_8" n="N005"/>год так, как прожили этот, то будем жить вместе до самой смерти и еще
                <milestone unit="line" facs="#facs_118_l_9" n="N006"/>золотую свадьбу отпразднуем". А мне он писал: «Скажу Вам по секрету, я даже
