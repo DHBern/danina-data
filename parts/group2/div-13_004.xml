@@ -2308,7 +2308,7 @@
 	"oa:hasBody": {
 		"@type": "cwrc:NoteInternal",
 		"dc:format": "text/plain",
-		"rdf:value": "[TODO]: Ist Olja n?"
+		"rdf:value": "[TODO]: Wer ist Olja?"
 	},
 	"as:generator": {
 		"@id": "https://leaf-writer.leaf-vre.org",
@@ -2408,7 +2408,7 @@
                <milestone unit="line" facs="#facs_118_l_38" n="N010"/>что он любит женщину, как сестру.
             </p>
          <p facs="#facs_118_r_4" xml:lang="ru" xml:id="p0360-ru">
-            <milestone unit="line" facs="#facs_118_l_4" n="N001"/>Один мой знакомый говорил мне: «Я очень люблю Олю<note type="researchNote">[TODO]: Ist Olja n?</note>, это правда, но как сест<milestone unit="line" facs="#facs_118_l_5" n="N002" break="no"/>ру и мне даже дико и нелепо подумать, что эта Оля, маленькая Оля, могла
+            <milestone unit="line" facs="#facs_118_l_4" n="N001"/>Один мой знакомый говорил мне: «Я очень люблю Олю<note type="researchNote">[TODO]: Wer ist Olja?</note>, это правда, но как сест<milestone unit="line" facs="#facs_118_l_5" n="N002" break="no"/>ру и мне даже дико и нелепо подумать, что эта Оля, маленькая Оля, могла
                <milestone unit="line" facs="#facs_118_l_6" n="N003"/>бы быть моей женой". Но маленькая Оля любила его долго и упорно, и он же<milestone unit="line" facs="#facs_118_l_7" n="N004"/>нился на ней. И вот, что он сказал ей через год: "Если мы проживем вместе еще
                <milestone unit="line" facs="#facs_118_l_8" n="N005"/>год так, как прожили этот, то будем жить вместе до самой смерти и еще
                <milestone unit="line" facs="#facs_118_l_9" n="N006"/>золотую свадьбу отпразднуем". А мне он писал: «Скажу Вам по секрету, я даже
