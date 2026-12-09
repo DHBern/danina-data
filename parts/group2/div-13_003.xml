@@ -1947,10 +1947,9 @@
 		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
 		"org": "http://www.w3.org/ns/org#"
 	},
-	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106110827442",
+	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106113250659",
 	"type": "oa:Annotation",
-	"dcterms:created": "2026-11-06T10:08:27.442Z",
-	"dcterms:modified": "2026-11-06T10:32:50.659Z",
+	"dcterms:created": "2026-11-06T10:32:50.659Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/rtwlk",
 		"@type": [
@@ -1961,7 +1960,7 @@
 	},
 	"oa:motivatedBy": "oa:identifying",
 	"oa:hasTarget": {
-		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106110827442#Target",
+		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106113250659#Target",
 		"@type": "oa:SpecificResource",
 		"oa:hasSource": {
 			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml",
@@ -1975,7 +1974,7 @@
 			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
-			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106110827442#Selector",
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106113250659#Selector",
 			"@type": "oa:XPathSelector",
 			"rdf:value": "TEI/text/body/p[55]/persName"
 		}
@@ -2027,10 +2026,9 @@
 		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
 		"org": "http://www.w3.org/ns/org#"
 	},
-	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106113224319",
+	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106113239148",
 	"type": "oa:Annotation",
-	"dcterms:created": "2026-11-06T10:32:24.319Z",
-	"dcterms:modified": "2026-11-06T10:32:39.148Z",
+	"dcterms:created": "2026-11-06T10:32:39.148Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/rtwlk",
 		"@type": [
@@ -2041,7 +2039,7 @@
 	},
 	"oa:motivatedBy": "oa:identifying",
 	"oa:hasTarget": {
-		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106113224319#Target",
+		"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106113239148#Target",
 		"@type": "oa:SpecificResource",
 		"oa:hasSource": {
 			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml",
@@ -2055,7 +2053,7 @@
 			"schema:softwareVersion": "4.3.2"
 		},
 		"oa:hasSelector": {
-			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106113224319#Selector",
+			"@id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106113239148#Selector",
 			"@type": "oa:XPathSelector",
 			"rdf:value": "TEI/text/body/p[57]/persName"
 		}
@@ -2232,7 +2230,7 @@
             </quote>
          </p>
          <p facs="#facs_111_r_6" xml:lang="ru" xml:id="p0332-ru">
-            <milestone unit="line" facs="#facs_111_l_9" n="N001"/>И вот холод объял меня и в грудь проник. И я жива. И я мертва заживо.<milestone unit="line" facs="#facs_111_l_10" n="N002" break="no"/>Прожита бесцельно жизнь, которая дается один, один только раз и никогда
+            <milestone unit="line" facs="#facs_111_l_9" n="N001"/>И вот холод объял меня и в грудь проник. И я жива. И я мертва заживо. <milestone unit="line" facs="#facs_111_l_10" n="N002" break="no"/>Прожита бесцельно жизнь, которая дается один, один только раз и никогда
                <milestone unit="line" facs="#facs_111_l_11" n="N003"/>не вернется...
             </p>
          <p facs="#facs_111_r_6" xml:lang="de" corresp="#p0332-ru">{TRANSLATION GOES HERE}
