@@ -1869,6 +1869,7 @@
 	"id": "https://raw.githubusercontent.com/DHBern/danina-data/main/parts/group2/div-13_003.xml?person_annotation_20261106113250659",
 	"type": "oa:Annotation",
 	"dcterms:created": "2026-11-06T10:32:50.659Z",
+	"dcterms:modified": "2026-12-09T12:17:25.453Z",
 	"dcterms:creator": {
 		"@id": "https://github.com/rtwlk",
 		"@type": [
